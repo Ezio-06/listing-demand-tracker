@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#818b98"/></marker></defs>
+<rect width="960" height="330" rx="12" fill="#ffffff"/>
+<text x="24" y="34.0" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">A trend needs the signals to agree</text>
+<rect x="24" y="56" width="400" height="42" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="40" y="74.0" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">Sales</text>
+<text x="40" y="90.0" font-size="10.5" fill="#59636e" font-weight="400" text-anchor="start">offers whose stock fell</text>
+<text x="408" y="82.0" font-size="12" fill="#2a78d6" font-weight="700" text-anchor="end">1 vote</text>
+<line x1="426" y1="77" x2="506" y2="176" stroke="#818b98" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="24" y="108" width="400" height="42" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="40" y="126.0" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">Restocks</text>
+<text x="40" y="142.0" font-size="10.5" fill="#59636e" font-weight="400" text-anchor="start">stock back up after selling</text>
+<text x="408" y="134.0" font-size="12" fill="#2a78d6" font-weight="700" text-anchor="end">1 vote</text>
+<line x1="426" y1="129" x2="506" y2="176" stroke="#818b98" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="24" y="160" width="400" height="42" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="40" y="178.0" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">New listings</text>
+<text x="40" y="194.0" font-size="10.5" fill="#59636e" font-weight="400" text-anchor="start">brand-new offer ids</text>
+<text x="408" y="186.0" font-size="12" fill="#2a78d6" font-weight="700" text-anchor="end">1 vote</text>
+<line x1="426" y1="181" x2="506" y2="176" stroke="#818b98" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="24" y="212" width="400" height="42" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="40" y="230.0" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">List price</text>
+<text x="40" y="246.0" font-size="10.5" fill="#59636e" font-weight="400" text-anchor="start">median now vs before</text>
+<text x="408" y="238.0" font-size="12" fill="#2a78d6" font-weight="700" text-anchor="end">1 vote</text>
+<line x1="426" y1="233" x2="506" y2="176" stroke="#818b98" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="24" y="264" width="400" height="42" rx="10" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.2"/>
+<text x="40" y="282.0" font-size="13" fill="#1f2328" font-weight="700" text-anchor="start">Seller reviews</text>
+<text x="40" y="298.0" font-size="10.5" fill="#59636e" font-weight="400" text-anchor="start">weakest: covers all their games</text>
+<text x="408" y="290.0" font-size="12" fill="#9a6700" font-weight="700" text-anchor="end">½ vote</text>
+<line x1="426" y1="285" x2="506" y2="176" stroke="#818b98" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="510" y="100" width="426" height="150" rx="10" fill="#eaf2fc" stroke="#2a78d6" stroke-width="1.2"/>
+<text x="530" y="128.0" font-size="13.5" fill="#1f2328" font-weight="700" text-anchor="start">Verdict, per product / location / rarity</text>
+<text x="530" y="154.0" font-size="12" fill="#1f2328" font-weight="400" text-anchor="start">RISING: 2.5+ votes up and sales not down</text>
+<text x="530" y="172.6" font-size="12" fill="#1f2328" font-weight="400" text-anchor="start">FALLING: the same, downward</text>
+<text x="530" y="191.2" font-size="12" fill="#1f2328" font-weight="400" text-anchor="start">Otherwise: steady or mixed</text>
+<text x="530" y="209.8" font-size="12" fill="#1f2328" font-weight="400" text-anchor="start">Too little data: "not enough data"</text>
+<text x="530" y="236.0" font-size="10.5" fill="#59636e" font-weight="400" text-anchor="start">Each signal moves only past ~2 standard errors of noise.</text>
+</svg>

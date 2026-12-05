@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="250" viewBox="0 0 960 250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#818b98"/></marker></defs>
+<rect width="960" height="250" rx="12" fill="#ffffff"/>
+<polyline points="0,151.9 10,156.7 20,156.3 30,152.3 40,151.7 50,151.4 60,146.5 70,142.9 80,145.5 90,147.8 100,146.6 110,147.9 120,152.1 130,151.5 140,146.7 150,145.2 160,145.2 170,141.1 180,137.9 190,140.9 200,144.1 210,143.2 220,143.7 230,147.2 240,146.3 250,140.8 260,138.7 270,139.1 280,136.1 290,133.3 300,136.6 310,140.5 320,139.6 330,139.2 340,141.8 350,140.7 360,134.8 370,132.2 380,133.3 390,131.4 400,129.1 410,132.5 420,136.8 430,135.9 440,134.4 450,136.1 460,134.8 470,128.8 480,126.0 490,127.8 500,127.1 510,125.3 520,128.5 530,133.0 540,131.8 550,129.1 560,129.9 570,128.7 580,123.0 590,120.2 600,122.6 610,123.2 620,121.7 630,124.5 640,128.8 650,127.3 660,123.6 670,123.5 680,122.6 690,117.3 700,114.7 710,117.8 720,119.5 730,118.2 740,120.4 750,124.2 760,122.5 770,117.8 780,117.0 790,116.5 800,112.0 810,109.7 820,113.4 830,115.9 840,114.7 850,116.0 860,119.3 870,117.2 880,111.8 890,110.5 900,110.6 910,107.1 920,105.1 930,109.2 940,112.4 950,111.0 960,111.3" fill="none" stroke="#2a78d6" stroke-width="2" opacity="0.18"/>
+<text x="40" y="82.0" font-size="42" fill="#1f2328" font-weight="800" text-anchor="start" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace">listing-demand-tracker</text>
+<text x="42" y="116.0" font-size="15.5" fill="#59636e" font-weight="500" text-anchor="start">Works out what sells on a marketplace by watching public listing pages, and only calls a trend when it can back it up.</text>
+<text x="42" y="182.0" font-size="28" fill="#2a78d6" font-weight="800" text-anchor="start">3</text>
+<text x="42" y="206.0" font-size="12.5" fill="#59636e" font-weight="400" text-anchor="start">marketplace categories</text>
+<text x="267" y="182.0" font-size="28" fill="#2a78d6" font-weight="800" text-anchor="start">5 min</text>
+<text x="267" y="206.0" font-size="12.5" fill="#59636e" font-weight="400" text-anchor="start">between snapshots</text>
+<text x="492" y="182.0" font-size="28" fill="#2a78d6" font-weight="800" text-anchor="start">98%</text>
+<text x="492" y="206.0" font-size="12.5" fill="#59636e" font-weight="400" text-anchor="start">of snapshots captured</text>
+<text x="717" y="182.0" font-size="28" fill="#2a78d6" font-weight="800" text-anchor="start">40M</text>
+<text x="717" y="206.0" font-size="12.5" fill="#59636e" font-weight="400" text-anchor="start">snapshot rows stored</text>
+</svg>

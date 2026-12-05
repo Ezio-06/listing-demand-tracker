@@ -1,0 +1,296 @@
+﻿group,label,verdict,confirmed,offers_sold_24h,sold_out_est_24h,sale_events_24h,sellers_with_sales_24h,offers_seen_24h,sellers_seen_24h,sell_through_24h,median_order_value,median_list_price,auto_delivery_share_sold,restocks_24h,new_listings_24h,reviews_24h,offers_sold_medium,restocks_medium,new_listings_medium,reviews_medium,median_list_price_medium,trend_sales,trend_restocks,trend_new_lists,trend_price,trend_reviews
+product,unit,steady,True,39,88,53,26,1696,394,0.023,2.8599,3.6783,0.0,8,185,307.1109,104,19,480,683.116,4.011,→,→,↓,→,→
+product,gamepass,steady,True,55,0,154,21,324,46,0.1698,5.4986,9.7909,0.0,0,17,548.5512,95,3,33,1092.1563,9.1978,→,?,→,→,→
+product,event currency farm,steady,True,13,0,16,7,148,41,0.0878,5.5042,5.7402,0.0,0,7,11.1486,20,0,26,31.4468,5.7491,→,?,→,→,→
+product,progress help,steady,False,8,2,9,8,61,34,0.1311,1.1301,0.3631,0.0,0,2,8.5342,8,0,12,10.2749,0.3961,→,?,→,→,→
+product,account,steady,True,3,7,4,3,44,35,0.0682,4.5878,46.5292,1.0,6,9,11.3726,7,6,20,25.8214,50.0619,→,→,→,→,→
+product,script,steady,True,7,0,10,6,65,44,0.1077,0.3575,0.0431,0.1429,0,9,52.9538,13,0,12,83.2939,0.046,→,?,→,→,→
+product,stat roll (no unit named),not enough data,True,1,4,1,1,22,17,0.0455,29.4636,8.6064,0.0,0,4,4.2264,3,1,15,14.6126,7.7256,?,?,→,↑,→
+product,get a unit / evo for you,not enough data,False,3,0,3,2,22,15,0.1364,6.7434,3.2278,0.0,0,2,2.2993,4,0,2,3.7816,2.865,?,?,?,↑,?
+product,skin,not enough data,False,2,1,2,2,80,39,0.025,0.6096,0.9259,0.0,0,2,7.1298,5,2,6,21.0057,0.7162,?,?,?,↑,→
+product,fodder unit,not enough data,False,1,0,1,1,2,2,0.5,4.2897,0.7921,0.0,0,0,0.4242,2,0,0,0.7333,0.7907,?,?,?,?,?
+product,gems farm,not enough data,False,1,0,1,1,9,9,0.1111,2.2877,0.1435,0.0,0,1,3.5365,2,0,2,11.2278,0.1432,?,?,?,→,→
+product,other service,not enough data,False,0,1,0,0,26,20,0.0,,1.5785,,0,3,3.3053,2,0,12,5.4746,1.5794,?,?,→,→,→
+product,promo codes / guide,not enough data,False,0,0,0,0,43,25,0.0,,0.0143,,0,2,20.1193,2,0,1,52.7095,0.0143,?,?,?,→,→
+product,level farm,not enough data,False,0,0,0,0,5,5,0.0,,0.3529,,0,1,3.2879,1,0,0,4.0121,1.3761,?,?,?,?,?
+product,private server,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0.3333,0.0432,?,?,?,?,?
+unit,dark mage,steady,True,13,5,19,11,74,57,0.1757,3.1142,4.054,0.0,2,15,33.3297,21,4,28,96.7596,4.7507,→,?,→,↓,→
+unit,umbra / cid,steady,False,1,7,1,1,73,54,0.0137,1.7187,3.1571,0.0,0,6,10.5755,8,1,38,28.7955,3.5096,→,?,↓,↓,→
+unit,sea god / poseidon,steady,True,2,4,5,2,39,33,0.0513,1.8315,1.435,0.0,3,4,5.5248,9,2,9,13.3549,1.9697,→,?,→,↓,→
+unit,vengeful swordsman / chihiro,not enough data,True,0,6,0,0,17,17,0.0,,7.9598,,0,3,5.8813,1,1,14,6.9537,7.1624,?,?,→,↑,→
+unit,dracula / alucard,not enough data,True,0,6,0,0,42,35,0.0,,40.1921,,0,4,4.4126,0,0,17,12.3273,40.2318,?,?,→,→,→
+unit,illusionist / aizen,not enough data,True,0,5,0,0,45,35,0.0,,45.9212,,0,10,8.9615,2,0,28,19.6339,43.0651,?,?,→,→,→
+unit,golden king / gilgamesh,not enough data,True,0,5,0,0,53,44,0.0,,6.173,,0,6,8.0169,2,2,15,14.9346,5.9351,?,?,→,→,→
+unit,switchblade,not enough data,True,2,2,3,2,54,43,0.037,1.0989,2.5467,0.0,0,8,6.5172,5,0,23,18.9146,2.2633,?,?,→,↑,→
+unit,somber / buzzsaw,not enough data,False,1,3,1,1,16,16,0.0625,0.9893,2.7227,0.0,0,1,2.8476,2,1,5,10.0862,1.4329,?,?,?,↑,→
+unit,-,not enough data,False,1,3,1,1,7,4,0.1429,4.5969,10.296,0.0,0,0,0.6667,0,0,6,2.9413,10.2364,?,?,?,→,?
+unit,shadowgirl / homura,not enough data,False,0,4,0,0,82,62,0.0,,21.1088,,0,13,12.5114,6,1,55,31.9093,18.7465,?,?,↓,↑,→
+unit,limit break,not enough data,False,3,0,3,3,8,6,0.375,2.1513,1.6862,0.0,1,0,3.8461,4,1,3,4.7871,1.6832,?,?,?,→,→
+unit,blood / power,not enough data,False,1,2,1,1,19,18,0.0526,1.8925,4.3051,0.0,0,2,3.4313,1,0,2,6.566,4.3444,?,?,?,→,→
+unit,ice queen / esdeath,not enough data,False,1,2,1,1,12,12,0.0833,1.0766,2.1424,0.0,0,0,1.0508,0,0,3,4.5646,1.4368,?,?,?,↑,?
+unit,deer-tan,not enough data,True,0,3,0,0,30,23,0.0,,2.7917,,0,3,3.9056,2,0,8,8.682,2.6593,?,?,→,→,→
+unit,chuuni,not enough data,True,0,3,0,0,29,26,0.0,,4.3051,,0,5,2.4988,3,0,13,5.4942,4.2911,?,?,→,→,?
+unit,legendary assassin / sakamoto,not enough data,False,2,0,5,2,28,24,0.0714,4.8839,1.6575,0.0,0,2,4.5844,3,3,8,11.3214,3.2957,?,?,→,↓,→
+unit,enlightened / buddha,not enough data,False,1,1,2,1,32,24,0.0312,2.8599,3.9841,0.0,0,3,10.3809,5,0,11,22.5971,3.5812,?,?,→,↑,→
+unit,elf mage / frieren,not enough data,False,1,1,1,1,35,30,0.0286,1.4299,2.9913,0.0,1,2,9.9099,5,0,9,14.5028,3.0585,?,?,→,→,→
+unit,siren,not enough data,False,1,1,1,1,25,23,0.04,2.5031,3.3006,0.0,0,4,3.0514,3,0,7,7.5893,2.5785,?,?,→,↑,→
+unit,millie / mamy,not enough data,False,1,1,1,1,33,20,0.0303,27.242,4.2889,0.0,0,4,2.5232,0,0,18,10.5573,4.3967,?,?,→,→,→
+unit,tiger,not enough data,False,1,1,1,1,3,3,0.3333,2.0019,1.435,0.0,0,0,1.0879,1,0,1,2.1962,2.0055,?,?,?,?,?
+unit,meta,not enough data,False,1,1,1,1,1,1,1.0,29.1772,33.2446,0.0,0,1,1.0,0,0,0,0,,?,?,?,?,?
+unit,cream / vanilla ice,not enough data,False,0,2,0,0,31,26,0.0,,1.2111,,0,4,3.3917,2,0,4,9.0921,1.4302,?,?,?,↓,→
+unit,stringy / doflamingo,not enough data,False,0,2,0,0,16,15,0.0,,1.8145,,0,3,2.1756,1,0,2,3.8341,2.0764,?,?,?,↓,?
+unit,shizo flicker,not enough data,False,0,2,0,0,14,13,0.0,,3.8818,,0,0,1.3987,0,0,5,2.9528,5.5049,?,?,?,↓,?
+unit,paragon devil,not enough data,False,0,2,0,0,5,5,0.0,,1.5729,,0,2,1.1091,0,0,0,0.9412,6.2671,?,?,?,?,?
+unit,skeleton knight / skull knight,not enough data,False,0,2,0,0,14,14,0.0,,3.7685,,0,3,2.4267,0,0,7,2.6306,4.5123,?,?,→,↓,?
+unit,violentine,not enough data,False,0,2,0,0,19,17,0.0,,2.5831,,0,1,0.8636,0,0,6,4.4515,2.7217,?,?,?,→,?
+unit,phoenix preorder,not enough data,False,0,2,0,0,6,6,0.0,,20.8081,,0,1,0.0909,0,0,3,0.1818,25.7848,?,?,?,↓,?
+unit,idol / ai,not enough data,False,1,0,1,1,24,18,0.0417,2.9792,2.9246,0.0,0,1,4.8736,5,0,8,9.9777,2.9916,?,?,?,→,→
+unit,tango,not enough data,False,1,0,1,1,2,2,0.5,1.7227,6.9599,0.0,0,0,0.1304,1,0,0,0.0909,6.9476,?,?,?,?,?
+unit,paradox vampire,not enough data,False,1,0,1,1,3,3,0.3333,2.8675,2.8701,0.0,0,0,0.125,0,0,1,0.2154,2.865,?,?,?,?,?
+unit,spirit reaper,not enough data,False,1,0,1,1,7,7,0.1429,0.5018,3.5537,0.0,0,0,1.5842,1,0,1,1.9634,3.5473,?,?,?,→,?
+unit,switch blade,not enough data,False,1,0,1,1,1,1,1.0,0.5434,0.5453,0.0,0,0,0.0526,0,0,0,0.5,0.5736,?,?,?,?,?
+unit,ice lily / emilia,not enough data,False,1,0,1,1,9,9,0.1111,3.8566,4.9017,0.0,0,0,1.8931,1,0,1,8.2333,3.8531,?,?,?,↑,→
+unit,skeleton king,not enough data,False,0,1,0,0,8,8,0.0,,4.0874,,0,0,0.5822,1,0,2,2.2747,3.0798,?,?,?,↑,?
+unit,trickster release,not enough data,False,0,1,0,0,3,3,0.0,,7.1752,,0,1,0.4346,2,0,1,0.2154,7.1408,?,?,?,?,?
+unit,killstreak,not enough data,False,0,1,0,0,23,21,0.0,,2.3282,,0,1,1.3912,0,1,4,6.0606,2.3241,?,?,?,→,?
+unit,veko veku,not enough data,False,0,1,0,0,2,2,0.0,,4.1136,,0,0,0.8427,0,0,1,1.9983,4.1071,?,?,?,?,?
+unit,doll spirit,not enough data,False,0,1,0,0,2,2,0.0,,5.6007,,0,0,0.7856,0,0,0,0.9412,8.5346,?,?,?,?,?
+unit,heart princess,not enough data,False,0,1,0,0,3,3,0.0,,1.435,,0,0,0.7856,0,0,0,1.1078,1.4325,?,?,?,?,?
+unit,pain / raukai,not enough data,False,0,1,0,0,18,16,0.0,,1.9953,,0,2,5.7703,0,0,4,10.7714,2.1504,?,?,?,→,→
+unit,inhuman / dazai,not enough data,False,0,1,0,0,36,31,0.0,,2.0091,,0,2,6.2264,0,0,8,16.1329,1.651,?,?,→,↑,→
+unit,robot / mechamaru,not enough data,False,0,1,0,0,16,16,0.0,,1.2603,,0,1,1.131,0,0,1,3.445,1.4325,?,?,?,↓,?
+unit,blade beast,not enough data,False,0,1,0,0,21,18,0.0,,2.7266,,0,3,5.8314,0,0,1,8.5787,2.7217,?,?,?,→,→
+unit,boxer,not enough data,False,0,1,0,0,4,4,0.0,,3.086,,0,0,0.2401,0,0,0,1.4,3.2231,?,?,?,?,?
+unit,crusader,not enough data,False,0,1,0,0,9,9,0.0,,1.148,,0,1,1.2788,0,0,1,3.7829,1.146,?,?,?,→,?
+unit,ratio overtime,not enough data,False,0,1,0,0,10,9,0.0,,1.5858,,0,2,1.4424,0,0,2,1.3801,1.8622,?,?,?,↓,?
+unit,jio over,not enough data,False,0,1,0,0,1,1,0.0,,976.8122,,0,0,0,0,0,0,0,978.5751,?,?,?,?,?
+unit,goolden king,not enough data,False,0,1,0,0,1,1,0.0,,8.7221,,0,0,0.0526,0,0,0,0.2,8.7382,?,?,?,?,?
+unit,ghost lady,not enough data,False,0,1,0,0,5,5,0.0,,6.4577,,0,1,0.6586,0,0,0,1.7256,6.7971,?,?,?,?,?
+unit,black dog,not enough data,False,0,1,0,0,10,9,0.0,,0.983,,0,1,0.9827,0,0,1,2.6559,1.146,?,?,?,↓,?
+unit,panda kumo,not enough data,False,0,1,0,0,1,1,0.0,,31.4561,,0,0,0,0,0,0,0,31.5147,?,?,?,?,?
+unit,ging white,not enough data,False,0,1,0,0,2,2,0.0,,48.3504,,0,0,0.5,0,0,1,0.4,48.3464,?,?,?,?,?
+unit,kansai osaka,not enough data,False,0,1,0,0,1,1,0.0,,6.4539,,0,0,0,0,0,0,0,6.4462,?,?,?,?,?
+unit,saki cyanblade,not enough data,False,0,1,0,0,4,4,0.0,,7.1703,,0,0,0.5769,0,0,1,2.0138,7.7354,?,?,?,?,?
+unit,shrimp,not enough data,False,0,1,0,0,2,2,0.0,,3.9448,,0,0,0,0,0,0,0.1429,3.9393,?,?,?,?,?
+unit,white snake,not enough data,False,0,1,0,0,3,3,0.0,,35.876,,0,1,0.2586,0,0,0,0.2454,23.7643,?,?,?,?,?
+unit,phoenix marko,not enough data,False,0,1,0,0,2,2,0.0,,204.7443,,0,0,0,0,0,1,0,204.4158,?,?,?,?,?
+unit,jelly heaven,not enough data,False,0,1,0,0,8,7,0.0,,2.2972,,0,2,1.071,0,0,1,1.0155,2.4468,?,?,?,→,?
+unit,silver hunter,not enough data,False,0,1,0,0,1,1,0.0,,5.7507,,0,0,0,0,0,0,0,5.7299,?,?,?,?,?
+unit,chuni,not enough data,False,0,1,0,0,1,1,0.0,,7.3339,,0,0,0,0,0,0,0.3333,7.3271,?,?,?,?,?
+unit,mage slayer,not enough data,False,0,1,0,0,5,4,0.0,,6.4577,,0,1,0.15,0,0,2,1.2,7.1982,?,?,?,↓,?
+unit,elize valkyrie,not enough data,False,0,1,0,0,1,1,0.0,,2.1449,,0,0,0,0,0,0,0,2.1487,?,?,?,?,?
+unit,elize lighthing,not enough data,False,0,1,0,0,1,1,0.0,,2.7169,,0,0,0,0,0,0,0,2.7217,?,?,?,?,?
+unit,wukong,not enough data,False,0,1,0,0,2,2,0.0,,7.2663,,0,0,0.6552,0,0,2,1.0566,11.4249,?,?,?,?,?
+unit,alucad,not enough data,False,0,1,0,0,1,1,0.0,,36.7867,,0,0,0,0,0,1,1.0,36.8509,?,?,?,?,?
+unit,there are,not enough data,False,0,1,0,0,1,1,0.0,,93.2232,,0,0,0,0,0,1,0,93.1116,?,?,?,?,?
+unit,water godes,not enough data,False,0,1,0,0,1,1,0.0,,42.8984,,0,0,0,0,0,1,0,42.9746,?,?,?,?,?
+unit,shidou joker,not enough data,False,0,1,0,0,1,1,0.0,,25.7384,,0,0,0,0,0,2,0,27.2172,?,?,?,?,?
+unit,hammerhead,not enough data,False,0,0,0,0,18,16,0.0,,5.6368,,0,3,2.0942,1,0,3,6.0028,5.7541,?,?,?,→,?
+unit,limitbreak,not enough data,False,0,0,0,0,1,1,0.0,,0.3428,,0,0,0,1,0,0,0.1429,0.3425,?,?,?,?,?
+unit,sting nail,not enough data,False,0,0,0,0,8,7,0.0,,3.9464,,0,0,0.5857,2,0,0,2.2006,4.2975,?,?,?,→,?
+unit,mint commander,not enough data,False,0,0,0,0,1,1,0.0,,1.435,,0,0,0.1875,1,0,0,1.0571,1.4325,?,?,?,?,?
+unit,service assistance,not enough data,False,0,0,0,0,1,1,0.0,,0.0,,1,0,0,1,2,0,0.4444,0.0,?,?,?,?,?
+unit,switchblack,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,1,0,2,1.5,6.0256,?,?,?,?,?
+unit,toad sensei,not enough data,False,0,0,0,0,24,22,0.0,,2.1887,,0,2,2.6368,0,0,1,7.2663,2.1845,?,?,?,→,→
+unit,weather girl,not enough data,False,0,0,0,0,14,11,0.0,,1.5068,,0,0,4.801,0,0,1,11.6982,1.4325,?,?,?,→,→
+unit,bunny,not enough data,False,0,0,0,0,6,5,0.0,,8.5799,,0,0,0.7245,0,0,0,2.4356,8.5722,?,?,?,→,?
+unit,paragon angel,not enough data,False,0,0,0,0,1,1,0.0,,10.0453,,0,0,0,0,0,0,0,10.0274,?,?,?,?,?
+unit,renzi,not enough data,False,0,0,0,0,2,2,0.0,,7.7878,,0,0,0.3157,0,0,0,0.7901,7.7739,?,?,?,?,?
+unit,saka,not enough data,False,0,0,0,0,1,1,0.0,,4.3051,,0,0,0.1875,0,0,0,0.6875,4.2975,?,?,?,?,?
+unit,fiend girl / hinami,not enough data,False,0,0,0,0,15,15,0.0,,1.221,,0,0,1.2588,0,0,1,5.0205,1.2218,?,?,?,→,?
+unit,puppet girl / yoshino,not enough data,False,0,0,0,0,16,16,0.0,,2.2972,,0,1,1.4656,0,0,1,4.2244,2.5988,?,?,?,↓,?
+unit,magic girl,not enough data,False,0,0,0,0,7,7,0.0,,2.1444,,0,2,1.1092,0,0,0,1.0792,2.1414,?,?,?,→,?
+unit,death ninja / immortal butcher,not enough data,False,0,0,0,0,20,16,0.0,,2.1126,,0,0,2.8662,0,0,3,8.1622,2.4352,?,?,?,↓,→
+unit,veko,not enough data,False,0,0,0,0,18,17,0.0,,3.8746,,0,1,1.6938,0,0,6,3.5697,4.1415,?,?,?,→,?
+unit,flash ninja / minato,not enough data,False,0,0,0,0,4,4,0.0,,4.2935,,0,0,1.3571,0,0,0,1.4571,4.2897,?,?,?,?,?
+unit,infinity mage,not enough data,False,0,0,0,0,10,10,0.0,,1.8905,,0,0,2.0981,0,0,2,8.3275,2.3418,?,?,?,↓,→
+unit,emili lili,not enough data,False,0,0,0,0,1,1,0.0,,5.7402,,0,0,0.2727,0,0,0,0.2,5.7299,?,?,?,?,?
+unit,gravity mage,not enough data,False,0,0,0,0,13,13,0.0,,2.2243,,0,1,1.3368,0,0,1,4.0326,2.823,?,?,?,↓,?
+unit,pirate king / roger,not enough data,False,0,0,0,0,17,16,0.0,,14.3546,,0,2,3.5939,0,0,6,4.9253,15.0411,?,?,→,→,→
+unit,green alien,not enough data,False,0,0,0,0,18,17,0.0,,2.6604,,0,2,5.5697,0,0,2,8.0455,5.6268,?,?,?,↓,→
+unit,curse / aki,not enough data,False,0,0,0,0,9,9,0.0,,2.4396,,0,0,0.4185,0,0,0,2.5479,2.3994,?,?,?,→,?
+unit,saka ribbon,not enough data,False,0,0,0,0,13,12,0.0,,2.8701,,0,0,1.4234,0,0,2,1.7288,2.8514,?,?,?,→,?
+unit,gazu maximum,not enough data,False,0,0,0,0,7,7,0.0,,1.8381,,0,1,1.2069,0,0,1,1.3872,1.8505,?,?,?,→,?
+unit,fiery commander / yamamoto,not enough data,False,0,0,0,0,15,12,0.0,,3.8608,,0,3,1.7843,0,0,1,1.9223,3.9326,?,?,?,→,?
+unit,messi,not enough data,False,0,0,0,0,5,5,0.0,,4.0038,,0,0,1.336,0,0,2,2.0215,4.2975,?,?,?,→,?
+unit,snow reaper / rukia,not enough data,False,0,0,0,0,9,9,0.0,,86.0585,,0,0,0.25,0,0,1,2.2167,87.7398,?,?,?,→,?
+unit,lord boron,not enough data,False,0,0,0,0,1,1,0.0,,78.9271,,0,0,0,0,0,0,0,78.7868,?,?,?,?,?
+unit,morbid shadow,not enough data,False,0,0,0,0,2,2,0.0,,2.7624,,0,0,0.1994,0,0,0,0.1,2.822,?,?,?,?,?
+unit,ghosty sacrifice,not enough data,False,0,0,0,0,4,4,0.0,,2.7481,,0,0,0.1304,0,0,0,0.5,3.1371,?,?,?,?,?
+unit,cat guard,not enough data,False,0,0,0,0,7,6,0.0,,10.7628,,0,0,1.4824,0,0,1,2.4894,6.7397,?,?,?,↑,?
+unit,bomb angel,not enough data,False,0,0,0,0,3,3,0.0,,1.435,,0,1,0,0,0,0,0.4167,1.442,?,?,?,?,?
+unit,private program,not enough data,False,0,0,0,0,1,1,0.0,,1.435,,0,0,1.0,0,0,0,2.0,1.4325,?,?,?,?,?
+unit,creem void,not enough data,False,0,0,0,0,1,1,0.0,,0.3575,,0,0,0,0,0,0,0,0.3581,?,?,?,?,?
+unit,high,not enough data,False,0,0,0,0,1,1,0.0,,42.8889,,0,0,0.1333,0,0,0,0.7667,27.8858,?,?,?,?,?
+unit,psychic princess,not enough data,False,0,0,0,0,5,5,0.0,,2.7145,,0,0,0,0,0,0,0.5611,2.4416,?,?,?,↑,?
+unit,silver slayer,not enough data,False,0,0,0,0,8,8,0.0,,2.7923,,0,1,31.0,0,0,0,43.5833,2.8568,?,?,?,→,→
+unit,lord alien,not enough data,False,0,0,0,0,9,9,0.0,,2.1526,,0,2,0.6937,0,0,3,0.5445,2.1487,?,?,?,→,?
+unit,android,not enough data,False,0,0,0,0,1,1,0.0,,576.5303,,0,0,0,0,0,0,0.1429,575.5052,?,?,?,?,?
+unit,tattermo,not enough data,False,0,0,0,0,1,1,0.0,,7.1752,,0,0,0,0,0,0,0,7.1624,?,?,?,?,?
+unit,stitches,not enough data,False,0,0,0,0,3,3,0.0,,5.3096,,0,0,0.2401,0,0,2,1.3725,5.7212,?,?,?,?,?
+unit,deaths ninja,not enough data,False,0,0,0,0,1,1,0.0,,5.3305,,0,0,0.1282,0,0,0,0.1026,5.321,?,?,?,?,?
+unit,mangaka / rohan,not enough data,False,0,0,0,0,13,13,0.0,,1.7226,,0,1,2.3606,0,0,3,5.1454,1.719,?,?,?,→,?
+unit,joker exclusive,not enough data,False,0,0,0,0,1,1,0.0,,43.0511,,0,0,0.1333,0,0,0,0.2667,42.9746,?,?,?,?,?
+unit,milli holi,not enough data,False,0,0,0,0,1,1,0.0,,2.4419,,0,0,0.1212,0,0,0,0.225,2.4518,?,?,?,?,?
+unit,sting relic,not enough data,False,0,0,0,0,3,3,0.0,,4.7356,,0,0,0.1212,0,0,0,0.225,4.7272,?,?,?,?,?
+unit,bubble gum,not enough data,False,0,0,0,0,4,4,0.0,,8.2458,,0,0,4.0,0,0,0,0,8.2311,?,?,?,?,?
+unit,dragon knight,not enough data,False,0,0,0,0,4,4,0.0,,1.4566,,0,0,0.3612,0,0,1,1.1319,1.454,?,?,?,?,?
+unit,boros alien,not enough data,False,0,0,0,0,2,2,0.0,,32.0588,,0,0,0,0,0,0,0.5833,53.9207,?,?,?,?,?
+unit,trash,not enough data,False,0,0,0,0,1,1,0.0,,0.4894,,0,0,0,0,0,0,0.1111,0.4894,?,?,?,?,?
+unit,lyla celestial,not enough data,False,0,0,0,0,7,7,0.0,,3.4154,,0,0,0.4685,0,0,2,1.08,3.5133,?,?,?,→,?
+unit,grand return,not enough data,False,0,0,0,0,1,1,0.0,,143.4966,,0,0,0.4,0,0,0,0.5,143.2415,?,?,?,?,?
+unit,kansai,not enough data,False,0,0,0,0,13,12,0.0,,1.7938,,0,3,2.7269,0,0,4,5.28,1.4398,?,?,?,↑,?
+unit,bubblegum,not enough data,False,0,0,0,0,12,11,0.0,,5.2379,,0,1,1.15,0,0,1,3.8611,5.3002,?,?,?,→,?
+unit,black assasin,not enough data,False,0,0,0,0,4,4,0.0,,4.3051,,0,0,0,0,0,1,0.6667,4.2975,?,?,?,?,?
+unit,cocoknight metal,not enough data,False,0,0,0,0,1,1,0.0,,2.4385,,0,0,0.6667,0,0,0,0,2.4342,?,?,?,?,?
+unit,turtle master,not enough data,False,0,0,0,0,5,5,0.0,,12.1314,,0,0,0.875,0,0,0,3.2029,11.0686,?,?,?,→,?
+unit,fire fist,not enough data,False,0,0,0,0,5,5,0.0,,1.2341,,0,0,0.8526,0,0,1,1.8127,1.3499,?,?,?,→,?
+unit,trickster,not enough data,False,0,0,0,0,1,1,0.0,,10.7628,,0,0,0.037,0,0,0,0.069,10.7436,?,?,?,?,?
+unit,kaori,not enough data,False,0,0,0,0,2,2,0.0,,1.2557,,0,0,0.2678,0,0,0,0.9151,1.2534,?,?,?,?,?
+unit,sharkfin,not enough data,False,0,0,0,0,2,2,0.0,,1.2198,,0,0,0.037,0,0,0,0.069,1.4325,?,?,?,?,?
+unit,flamefeather,not enough data,False,0,0,0,0,4,4,0.0,,1.3292,,0,1,1.037,0,0,1,0.069,1.4325,?,?,?,?,?
+unit,joker shidou,not enough data,False,0,0,0,0,1,1,0.0,,64.5767,,0,0,0,0,0,0,1.4828,40.786,?,?,?,?,?
+unit,thorfin viking,not enough data,False,0,0,0,0,2,1,0.0,,114.8076,,0,0,0,0,0,0,0,85.9583,?,?,?,?,?
+unit,phantom king,not enough data,False,0,0,0,0,5,5,0.0,,2.3282,,0,1,1.2723,0,0,2,0.4349,2.7963,?,?,?,↓,?
+unit,isen,not enough data,False,0,0,0,0,1,1,0.0,,143.5038,,0,0,0,0,0,0,0,143.2486,?,?,?,?,?
+unit,troy flame,not enough data,False,0,0,0,0,4,4,0.0,,8.6102,,0,1,0,0,0,0,0.4444,8.5949,?,?,?,?,?
+unit,scarlet slayer,not enough data,False,0,0,0,0,5,5,0.0,,7.1752,,0,1,0.9,0,0,0,0.4338,8.587,?,?,?,↓,?
+unit,flamefeather arcane,not enough data,False,0,0,0,0,4,4,0.0,,1.4924,,0,0,0.1637,0,0,1,0.6909,1.4898,?,?,?,?,?
+unit,tiger moonlight,not enough data,False,0,0,0,0,5,5,0.0,,1.5785,,0,1,0.1304,0,0,0,0.5783,1.5757,?,?,?,→,?
+unit,fridge,not enough data,False,0,0,0,0,2,2,0.0,,11.8032,,0,0,0.0769,0,0,0,0.1179,0.721,?,?,?,?,?
+unit,shizo,not enough data,False,0,0,0,0,2,2,0.0,,11.265,,0,0,0.069,0,0,0,0.1909,11.245,?,?,?,?,?
+unit,silver king,not enough data,False,0,0,0,0,3,3,0.0,,3.3006,,0,0,0,0,0,0,1.0126,3.2947,?,?,?,?,?
+unit,ghosty,not enough data,False,0,0,0,0,1,1,0.0,,2.4396,,0,0,0.069,0,0,0,0.1,2.4352,?,?,?,?,?
+unit,cowardly,not enough data,False,0,0,0,0,1,1,0.0,,8.6102,,0,0,0.069,0,0,0,0.1,8.5949,?,?,?,?,?
+unit,swingo,not enough data,False,0,0,0,0,1,1,0.0,,5.7402,,0,0,0.069,0,0,0,0.1,5.7299,?,?,?,?,?
+unit,display gamepass,not enough data,False,0,0,0,0,2,2,0.0,,1.6933,,0,0,0.2834,0,0,0,1.3462,1.6903,?,?,?,?,?
+unit,sting,not enough data,False,0,0,0,0,1,1,0.0,,7.046,,0,0,0.6667,0,0,0,0.5,7.0335,?,?,?,?,?
+unit,marco phoenix,not enough data,False,0,0,0,0,1,1,0.0,,71.4911,,0,0,0,0,0,0,0,71.6243,?,?,?,?,?
+unit,menace rapidflow,not enough data,False,0,0,0,0,1,1,0.0,,0.574,,0,0,0,0,0,0,0.1111,1.0004,?,?,?,?,?
+unit,black assassin,not enough data,False,0,0,0,0,2,2,0.0,,6.3287,,0,0,0,0,0,0,0.1825,6.3261,?,?,?,?,?
+unit,gas,not enough data,False,0,0,0,0,10,10,0.0,,3.1449,,0,1,0.2298,0,0,1,1.0602,3.2661,?,?,?,→,?
+unit,saki old,not enough data,False,0,0,0,0,1,1,0.0,,10.0453,,0,0,0,0,0,0,0.1111,10.0274,?,?,?,?,?
+unit,mythical sacrifice,not enough data,False,0,0,0,0,1,1,0.0,,0.3676,,0,0,0,0,0,0,0,0.367,?,?,?,?,?
+unit,kisame,not enough data,False,0,0,0,0,1,1,0.0,,5.0285,,0,0,0,0,0,0,0.2,5.0212,?,?,?,?,?
+unit,bunny night,not enough data,False,0,0,0,0,2,2,0.0,,5.0754,,0,0,0.6282,0,0,0,1.536,7.3393,?,?,?,?,?
+unit,icy dragon,not enough data,False,0,0,0,0,3,2,0.0,,3.7311,,0,0,0,0,0,0,0,3.7245,?,?,?,?,?
+unit,cowardly scared,not enough data,False,0,0,0,0,4,4,0.0,,4.5204,,0,1,0.3235,0,0,0,1.0,3.2947,?,?,?,?,?
+unit,bleed queen,not enough data,False,0,0,0,0,8,8,0.0,,2.1179,,0,2,0.7566,0,0,3,0.362,3.0855,?,?,?,↓,?
+unit,arlem junior,not enough data,False,0,0,0,0,2,2,0.0,,12.1735,,0,0,0.2949,0,0,0,0.3168,12.1518,?,?,?,?,?
+unit,sharkfin tailless,not enough data,False,0,0,0,0,1,1,0.0,,4.5921,,0,0,0,0,0,0,0.1,4.584,?,?,?,?,?
+unit,spirit prodigy,not enough data,False,0,0,0,0,1,1,0.0,,4.3064,,0,0,0,0,0,0,0,4.2975,?,?,?,?,?
+unit,hidan,not enough data,False,0,0,0,0,1,1,0.0,,6.4577,,0,0,0,0,0,0,0,6.4628,?,?,?,?,?
+unit,cat girl,not enough data,False,0,0,0,0,5,5,0.0,,5.5966,,0,0,0.5077,0,0,1,0.8462,5.5867,?,?,?,→,?
+unit,gas toxic,not enough data,False,0,0,0,0,4,4,0.0,,1.4325,,0,1,0,0,0,0,0.027,1.4325,?,?,?,?,?
+unit,flamefeather avdo,not enough data,False,0,0,0,0,1,1,0.0,,3.9212,,0,0,0,0,0,0,0.25,4.1105,?,?,?,?,?
+unit,karma thunder,not enough data,False,0,0,0,0,3,3,0.0,,1.4355,,0,1,0.1282,0,0,0,0.1222,4.3424,?,?,?,?,?
+unit,orange commander,not enough data,False,0,0,0,0,1,1,0.0,,7.2299,,0,0,0.1282,0,0,0,0.1026,7.217,?,?,?,?,?
+unit,riony devil,not enough data,False,0,0,0,0,3,3,0.0,,3.6593,,0,2,0.2074,0,0,0,0,3.7245,?,?,?,?,?
+unit,spirit sniper,not enough data,False,0,0,0,0,1,1,0.0,,1.0763,,0,0,0.0769,0,0,0,0,1.0744,?,?,?,?,?
+unit,brawler soul,not enough data,False,0,0,0,0,3,3,0.0,,12.5566,,0,0,3.2308,0,0,0,4.0962,13.4062,?,?,?,?,?
+unit,brawler,not enough data,False,0,0,0,0,1,1,0.0,,1.838,,0,0,0,0,0,0,0.45,1.4408,?,?,?,?,?
+unit,flower ninja,not enough data,False,0,0,0,0,1,1,0.0,,1.838,,0,0,0,0,0,0,0.45,1.0397,?,?,?,?,?
+unit,saki,not enough data,False,0,0,0,0,3,3,0.0,,1.8381,,0,0,0,0,0,0,0.25,1.8664,?,?,?,?,?
+unit,ice dragon,not enough data,False,0,0,0,0,2,2,0.0,,3.3255,,0,1,0.1304,0,0,0,0.25,3.0579,?,?,?,?,?
+unit,unohana bleed,not enough data,False,0,0,0,0,2,2,0.0,,38.0285,,0,0,0.75,0,0,0,1.0,35.8122,?,?,?,?,?
+unit,riony rias,not enough data,False,0,0,0,0,1,1,0.0,,3.6762,,0,0,0,0,0,0,0,3.6903,?,?,?,?,?
+unit,englightened,not enough data,False,0,0,0,0,1,1,0.0,,1.435,,0,0,0.0909,0,0,0,0.1818,1.4325,?,?,?,?,?
+unit,azure seraph,not enough data,False,0,0,0,0,6,6,0.0,,4.5923,,0,1,0.3612,0,0,0,0.9176,5.5045,?,?,?,↓,?
+unit,display,not enough data,False,0,0,0,0,1,1,0.0,,1.2341,,0,0,0,0,0,0,0.25,1.2319,?,?,?,?,?
+unit,commander headless,not enough data,False,0,0,0,0,1,1,0.0,,5.7402,,0,0,0.0435,0,0,0,0.0455,5.7299,?,?,?,?,?
+unit,cotton sheep,not enough data,False,0,0,0,0,5,5,0.0,,7.6057,,0,1,2.5,0,0,0,1.7857,10.0107,?,?,?,↓,?
+unit,display gift,not enough data,False,0,0,0,0,1,1,0.0,,1.435,,0,0,0,0,0,0,0,1.4325,?,?,?,?,?
+unit,doll gowther,not enough data,False,0,0,0,0,1,1,0.0,,2.1716,,0,0,0,0,0,0,0.25,2.1838,?,?,?,?,?
+unit,kansai aprilevent,not enough data,False,0,0,0,0,1,1,0.0,,7.1752,,0,0,0,0,0,0,0,7.1624,?,?,?,?,?
+unit,julias,not enough data,False,0,0,0,0,1,1,0.0,,0.9328,,0,0,0,0,0,0,0,0.9311,?,?,?,?,?
+unit,player argus,not enough data,False,0,0,0,0,1,1,0.0,,0.4449,,0,0,0.2308,0,0,0,0.8462,0.4441,?,?,?,?,?
+unit,sharkfin kisame,not enough data,False,0,0,0,0,1,1,0.0,,1.435,,0,0,0,0,0,0,0,1.4325,?,?,?,?,?
+unit,virtual samurai,not enough data,False,0,0,0,0,1,1,0.0,,2.8701,,0,0,0,0,0,0,0,2.865,?,?,?,?,?
+unit,physic princess,not enough data,False,0,0,0,0,1,1,0.0,,1.2915,,0,0,0,0,0,0,0.3333,1.8622,?,?,?,?,?
+unit,byda,not enough data,False,0,0,0,0,1,1,0.0,,1.4338,,0,0,0,0,0,0,0,1.4325,?,?,?,?,?
+unit,nagumo,not enough data,False,0,0,0,0,2,2,0.0,,5.892,,0,0,0,0,0,0,0.2857,3.5892,?,?,?,?,?
+unit,wholesale inventory,not enough data,False,0,0,0,0,1,1,0.0,,91.9048,,0,0,0,0,0,0,0,91.7414,?,?,?,?,?
+unit,complete infinity,not enough data,False,0,0,0,0,1,1,0.0,,6.4342,,0,0,0,0,0,0,0.25,6.4462,?,?,?,?,?
+unit,toxic rage,not enough data,False,0,0,0,0,1,1,0.0,,3.6702,,0,0,0,0,0,0,0.2714,1.9574,?,?,?,?,?
+unit,catgirl hell,not enough data,False,0,0,0,0,1,1,0.0,,8.5638,,0,0,0,0,0,0,0.0714,8.5638,?,?,?,?,?
+unit,dio over,not enough data,False,0,0,0,0,1,1,0.0,,975.3101,,0,0,0.0345,0,0,1,4.4138,919.2154,?,?,?,?,?
+unit,death hihja,not enough data,False,0,0,0,0,2,2,0.0,,1.039,,0,0,0.0526,0,0,1,0.5,1.0371,?,?,?,?,?
+unit,artificial aaa,not enough data,False,0,0,0,0,1,1,0.0,,200.9053,,0,0,0,0,0,0,0,200.5481,?,?,?,?,?
+unit,explosive mage,not enough data,False,0,0,0,0,1,1,0.0,,4.3051,,0,0,0.0909,0,0,0,0.1818,4.2975,?,?,?,?,?
+unit,bunny noevo,not enough data,False,0,0,0,0,1,1,0.0,,1.148,,0,0,0,0,0,0,0.2857,1.1484,?,?,?,?,?
+unit,cosmetic rare,not enough data,False,0,0,0,0,1,1,0.0,,3.1858,,0,0,0.5,0,0,0,0.6667,3.1801,?,?,?,?,?
+unit,green commander,not enough data,False,0,0,0,0,1,1,0.0,,5.7402,,0,0,0,0,0,1,0.1154,5.7124,?,?,?,?,?
+unit,purple commander,not enough data,False,0,0,0,0,1,1,0.0,,7.1752,,0,0,0,0,0,1,0.1154,7.1405,?,?,?,?,?
+unit,legedary assasin,not enough data,False,0,0,0,0,1,1,0.0,,1.435,,0,0,0.0526,0,0,1,0.1429,1.4325,?,?,?,?,?
+unit,android artificial,not enough data,False,0,0,0,0,1,1,0.0,,202.1906,,0,0,0.0909,0,0,1,0.0667,201.8311,?,?,?,?,?
+unit,hie demonshade,not enough data,False,0,0,0,0,1,1,0.0,,110.2858,,0,0,0.0909,0,0,1,0.0667,110.0897,?,?,?,?,?
+unit,ice claw,not enough data,False,0,0,0,0,1,1,0.0,,2.4468,,0,0,0,0,0,1,0.5,2.6507,?,?,?,?,?
+unit,killstreat,not enough data,False,0,0,0,0,1,1,0.0,,0.286,,0,0,0,0,0,1,0,0.2865,?,?,?,?,?
+unit,killsteak,not enough data,False,0,0,0,0,1,1,0.0,,1.2939,,0,0,0,0,0,1,0.3333,1.2854,?,?,?,?,?
+unit,bleedqueen unohana,not enough data,False,0,0,0,0,1,1,0.0,,67.7437,,0,0,0,0,0,1,0.8,68.2423,?,?,?,?,?
+unit,preorder explosion,not enough data,False,0,0,0,0,1,1,0.0,,143.5038,,0,0,0,0,0,0,0,,?,?,?,?,?
+unit,rias riony,not enough data,False,0,0,0,0,1,1,0.0,,64.5767,,0,0,0.0909,0,0,1,0.4828,71.6243,?,?,?,?,?
+unit,budda meta,not enough data,False,0,0,0,0,1,1,0.0,,17.938,,0,0,0,0,0,1,0,21.4873,?,?,?,?,?
+unit,boxer exclusive,not enough data,False,0,0,0,0,1,1,0.0,,2.6454,,0,1,0.3235,0,0,0,0,,?,?,?,?,?
+unit,vengerful swordsman,not enough data,False,0,0,0,0,1,1,0.0,,20.0905,,0,1,0.3333,0,0,0,0,,?,?,?,?,?
+unit,switchbade decent,not enough data,False,0,0,0,0,1,1,0.0,,0.7149,,0,1,0,0,0,0,0,,?,?,?,?,?
+unit,issei dragon,not enough data,False,0,0,0,0,1,1,0.0,,17.2205,,0,1,0,0,0,0,0,,?,?,?,?,?
+unit,sky god,not enough data,False,0,0,0,0,1,1,0.0,,245.0673,,0,1,0,0,0,0,0,,?,?,?,?,?
+unit,churning,not enough data,False,0,0,0,0,1,1,0.0,,0.3575,,0,1,0,0,0,0,0,,?,?,?,?,?
+unit,explosion mage,not enough data,False,0,0,0,0,1,1,0.0,,10.2462,,0,1,0,0,0,0,0,22.9708,?,?,?,?,?
+unit,shisui flicker,not enough data,False,0,0,0,0,1,1,0.0,,14.3504,,0,1,0,0,0,0,0,,?,?,?,?,?
+unit,some crazy,not enough data,False,0,0,0,0,1,1,0.0,,23.8084,,0,1,0.8,0,0,0,0,,?,?,?,?,?
+unit,nail sting,not enough data,False,0,0,0,0,1,1,0.0,,3.4311,,0,1,0.2857,0,0,0,0,8.2373,?,?,?,?,?
+unit,blue faire,not enough data,False,0,0,0,0,1,1,0.0,,387.4603,,0,1,0,0,0,0,0,,?,?,?,?,?
+unit,kyoka kaori,not enough data,False,0,0,0,0,1,1,0.0,,5.7402,,0,1,0.5,0,0,0,0,,?,?,?,?,?
+unit,bloodcry winter,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,1.4277,?,?,?,?,?
+unit,elize true,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,1.2265,?,?,?,?,?
+unit,toby floor,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,1.1547,?,?,?,?,?
+unit,doll,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0.2857,2.4059,?,?,?,?,?
+unit,headless commander,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,5.4915,?,?,?,?,?
+unit,magic disbeliever,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,0.9359,?,?,?,?,?
+unit,venguful swordsman,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,1.0,7.1408,?,?,?,?,?
+unit,wratho count,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,1.1238,?,?,?,?,?
+unit,kaori crimson,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,12.8709,?,?,?,?,?
+unit,kansai daydream,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0.7273,0.2861,?,?,?,?,?
+unit,sombra,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,5.7299,?,?,?,?,?
+unit,boxer unob,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,9.2786,?,?,?,?,?
+unit,phoenix,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,108.0579,?,?,?,?,?
+unit,julias caesar,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,24.4681,?,?,?,?,?
+unit,lillstreak,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,2.0891,?,?,?,?,?
+unit,bodybuilder battlepass,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,14.2782,?,?,?,?,?
+unit,chuni evolution,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,0.7178,?,?,?,?,?
+unit,farming summer,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,1.0799,?,?,?,?,?
+unit,phoenix flames,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,23.636,?,?,?,?,?
+unit,deet ran,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0.7273,0.2146,?,?,?,?,?
+unit,pack,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,18.6638,?,?,?,?,?
+unit,kansai april,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,3.4956,?,?,?,?,?
+unit,phoenix marco,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,24.367,?,?,?,?,?
+unit,darkmage,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0.5,3.8461,?,?,?,?,?
+unit,joker,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0.2,17.1898,?,?,?,?,?
+unit,deer tun,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0.4,3.6019,?,?,?,?,?
+unit,elfmage,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,0,0,1.4334,?,?,?,?,?
+unit,messi exclusuve,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,1,0,8.5639,?,?,?,?,?
+unit,viking thorfin,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,1,0,57.5944,?,?,?,?,?
+unit,gilglamesh,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,1,0.7778,4.304,?,?,?,?,?
+unit,lelouch,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,1,0.4828,50.1673,?,?,?,?,?
+unit,elize lightning,not enough data,False,0,0,0,0,0,0,0.0,,,,0,0,0,0,0,1,0,20.4727,?,?,?,?,?
+unit evo,evo,steady,True,21,54,33,15,919,272,0.0229,3.1004,4.2889,0.0,4,121,179.3372,66,14,280,427.9731,4.2831,→,→,→,→,↓
+unit evo,-,steady,True,13,37,15,11,590,247,0.022,2.8599,4.8186,0.0,3,47,92.4412,19,4,162,188.8909,5.0387,→,?,↓,→,→
+unit evo,unevo,steady,True,5,0,5,4,187,86,0.0267,1.2126,1.2131,0.0,1,17,35.3325,19,1,38,66.252,1.2176,→,?,→,→,→
+unit shiny,normal,steady,True,33,65,45,22,1287,323,0.0256,2.4176,2.8701,0.0,7,143,217.2259,95,18,379,502.2258,3.053,↓,→,↓,→,→
+unit shiny,shiny,steady,True,6,23,8,6,409,197,0.0147,3.9315,7.864,0.0,1,42,89.885,9,1,101,180.8902,8.2198,→,?,→,→,→
+unit stats,-,steady,True,35,62,49,22,1364,336,0.0257,2.4176,3.134,0.0,8,132,256.8076,95,17,305,558.2827,3.3117,→,→,→,→,→
+unit stats,SSS,not enough data,False,0,17,0,0,147,82,0.0,,17.2057,,0,19,24.1665,2,0,72,53.0759,18.608,?,?,↓,→,→
+unit stats,rolled,steady,False,4,10,4,4,185,92,0.0216,4.8144,5.7418,0.0,0,34,26.1367,7,2,103,71.7574,5.7423,→,?,↓,→,→
+gamepass,bundle,steady,True,16,0,25,8,126,29,0.127,34.0291,43.0476,0.0,0,12,201.3834,39,0,11,390.6828,42.8004,→,?,→,→,→
+gamepass,premium / battle pass,steady,False,14,0,66,14,24,24,0.5833,5.1756,5.5716,0.0,0,1,75.2906,19,1,3,147.1333,5.7228,→,?,?,→,→
+gamepass,any gamepass (per robux),steady,False,7,0,19,6,25,24,0.28,5.7129,0.0072,0.0,0,2,123.2977,11,0,1,276.2978,0.0072,→,?,?,→,→
+gamepass,other pass,steady,False,6,0,22,6,23,21,0.2609,7.4567,8.5796,0.0,0,1,44.9608,9,1,2,81.0442,8.9387,→,?,?,→,→
+gamepass,vip,steady,False,6,0,14,6,14,14,0.4286,1.9968,2.0807,0.0,0,1,29.8108,5,1,2,36.9385,2.3241,→,?,?,↓,→
+gamepass,trait rerolls,steady,False,3,0,5,3,40,13,0.075,107.5261,47.9548,0.0,0,0,35.1712,6,0,7,91.5502,31.7907,→,?,?,↑,→
+gamepass,skip levels,not enough data,False,2,0,2,2,15,15,0.1333,6.6715,7.4748,0.0,0,0,16.9953,4,0,1,31.1135,8.4524,?,?,?,↓,→
+gamepass,unit storage,not enough data,False,1,0,1,1,4,4,0.25,0.7142,1.0763,0.0,0,0,1.6607,1,0,1,1.6466,1.771,?,?,?,?,?
+gamepass,gems,not enough data,False,0,0,0,0,16,6,0.0,,6.5519,,0,0,5.8503,1,0,3,9.0286,8.709,?,?,?,↓,→
+gamepass,display units,not enough data,False,0,0,0,0,13,9,0.0,,2.9741,,0,0,3.8049,0,0,2,9.9691,2.9993,?,?,?,→,→
+gamepass,event currency,not enough data,False,0,0,0,0,24,5,0.0,,5.5238,,0,0,10.3255,0,0,0,16.7517,5.1207,?,?,?,→,→

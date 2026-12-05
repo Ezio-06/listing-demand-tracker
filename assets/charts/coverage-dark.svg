@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="306" viewBox="0 0 960 306" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#656c76"/></marker></defs>
+<rect width="960" height="306" rx="12" fill="#0d1117"/>
+<text x="24" y="34.0" font-size="17" fill="#f0f6fc" font-weight="700" text-anchor="start">Did it actually collect? 24 hours to 2026-11-23</text>
+<text x="24" y="56.0" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">Expected: one snapshot per category every 5 minutes = 288 slots a day.</text>
+<text x="24" y="106.0" font-size="13" fill="#f0f6fc" font-weight="700" text-anchor="start">Steal An Egg</text>
+<rect x="190" y="86" width="560" height="28" rx="6" fill="#2a1517" stroke="#f85149" stroke-width="1"/>
+<rect x="190" y="86" width="548.2" height="28" rx="6" fill="#3fb950" opacity="0.85"/>
+<text x="764" y="105.0" font-size="15" fill="#f0f6fc" font-weight="800" text-anchor="start">97.9%</text>
+<text x="190" y="132.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">282 of 288 slots filled · good runs: 10 PC + 272 phone</text>
+<text x="24" y="168.0" font-size="13" fill="#f0f6fc" font-weight="700" text-anchor="start">Murder Mystery 2</text>
+<rect x="190" y="148" width="560" height="28" rx="6" fill="#2a1517" stroke="#f85149" stroke-width="1"/>
+<rect x="190" y="148" width="550.5" height="28" rx="6" fill="#3fb950" opacity="0.85"/>
+<text x="764" y="167.0" font-size="15" fill="#f0f6fc" font-weight="800" text-anchor="start">98.3%</text>
+<text x="190" y="194.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">283 of 288 slots filled · good runs: 9 PC + 273 phone</text>
+<text x="24" y="230.0" font-size="13" fill="#f0f6fc" font-weight="700" text-anchor="start">Anime Adventures</text>
+<rect x="190" y="210" width="560" height="28" rx="6" fill="#2a1517" stroke="#f85149" stroke-width="1"/>
+<rect x="190" y="210" width="550.5" height="28" rx="6" fill="#3fb950" opacity="0.85"/>
+<text x="764" y="229.0" font-size="15" fill="#f0f6fc" font-weight="800" text-anchor="start">98.3%</text>
+<text x="190" y="256.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">283 of 288 slots filled · good runs: 9 PC + 273 phone</text>
+<text x="24" y="280.0" font-size="11.5" fill="#9198a1" font-weight="400" text-anchor="start">Red = slots missed (5-6 per category, in 4 gaps of 10-16 min; every failed attempt was a name-resolution (DNS) error).</text>
+</svg>

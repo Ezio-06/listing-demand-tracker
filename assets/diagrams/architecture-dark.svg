@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="310" viewBox="0 0 960 310" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#656c76"/></marker></defs>
+<rect width="960" height="310" rx="12" fill="#0d1117"/>
+<text x="24" y="34.0" font-size="17" fill="#f0f6fc" font-weight="700" text-anchor="start">Two devices, one database</text>
+<rect x="24" y="60" width="210" height="80" rx="10" fill="#13233a" stroke="#4493f8" stroke-width="1.2"/>
+<text x="40" y="86.0" font-size="14" fill="#f0f6fc" font-weight="700" text-anchor="start">PC collector</text>
+<text x="40" y="108.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">Every 5 min while the PC</text>
+<text x="40" y="122.8" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">is on. Main collector.</text>
+<rect x="24" y="190" width="210" height="80" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.2"/>
+<text x="40" y="216.0" font-size="14" fill="#f0f6fc" font-weight="700" text-anchor="start">Phone collector (backup)</text>
+<text x="40" y="238.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">Takes over after 6 min of</text>
+<text x="40" y="252.8" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">no PC heartbeat.</text>
+<line x1="110" y1="142" x2="110" y2="188" stroke="#656c76" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="122" y="170.0" font-size="10.5" fill="#9198a1" font-weight="400" text-anchor="start">heartbeat every minute</text>
+<line x1="190" y1="188" x2="190" y2="142" stroke="#656c76" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="202" y="160.0" font-size="10.5" fill="#9198a1" font-weight="400" text-anchor="start">snapshots merged in</text>
+<rect x="330" y="100" width="230" height="110" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.2"/>
+<text x="346" y="128.0" font-size="14" fill="#f0f6fc" font-weight="700" text-anchor="start">SQLite + raw pages</text>
+<text x="346" y="150.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">offers, sellers, runs, and</text>
+<text x="346" y="164.8" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">a gzipped copy of every</text>
+<text x="346" y="179.7" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">page, so bugs can be re-parsed</text>
+<line x1="236" y1="100" x2="328" y2="130" stroke="#656c76" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="236" y1="230" x2="328" y2="190" stroke="#656c76" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#ah)"/>
+<rect x="660" y="60" width="276" height="64" rx="10" fill="#12261a" stroke="#3fb950" stroke-width="1.2"/>
+<text x="676" y="86.0" font-size="14" fill="#3fb950" font-weight="700" text-anchor="start">report.py</text>
+<text x="676" y="106.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">todo.md (plain words) + numbers.csv</text>
+<rect x="660" y="142" width="276" height="64" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.2"/>
+<text x="676" y="168.0" font-size="14" fill="#f0f6fc" font-weight="700" text-anchor="start">coverage.py</text>
+<text x="676" y="188.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">Did every 5-minute slot get filled?</text>
+<rect x="660" y="224" width="276" height="64" rx="10" fill="#151b23" stroke="#3d444d" stroke-width="1.2"/>
+<text x="676" y="250.0" font-size="14" fill="#f0f6fc" font-weight="700" text-anchor="start">housekeeping.py (daily)</text>
+<text x="676" y="270.0" font-size="11" fill="#9198a1" font-weight="400" text-anchor="start">Delete old, compress unchanged rows</text>
+<line x1="562" y1="155" x2="658" y2="92" stroke="#656c76" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="562" y1="155" x2="658" y2="174" stroke="#656c76" stroke-width="1.6" marker-end="url(#ah)"/>
+<line x1="562" y1="155" x2="658" y2="256" stroke="#656c76" stroke-width="1.6" marker-end="url(#ah)"/>
+</svg>

@@ -1,0 +1,33 @@
+﻿group,label,verdict,confirmed,offers_sold_24h,sold_out_est_24h,sale_events_24h,sellers_with_sales_24h,offers_seen_24h,sellers_seen_24h,sell_through_24h,median_order_value,median_list_price,auto_delivery_share_sold,restocks_24h,new_listings_24h,reviews_24h,offers_sold_medium,restocks_medium,new_listings_medium,reviews_medium,median_list_price_medium,trend_sales,trend_restocks,trend_new_lists,trend_price,trend_reviews
+product,egg,mixed,False,79,,93,63,3923,663,0.0201,0.255,0.3637,0.0127,0,68,230.4973,160,2,280,452.8245,0.3223,→,?,↓,↑,→
+product,script,steady,True,50,,59,46,958,459,0.0522,0.0245,0.1055,0.36,0,20,289.7579,116,6,53,563.4277,0.1093,→,?,→,→,→
+product,gamepass,steady,True,24,,34,16,277,76,0.0866,2.2704,3.7159,0.0,0,6,412.8768,39,1,15,1024.4529,3.7508,→,?,→,→,↓
+product,other,steady,True,18,,20,13,827,313,0.0218,0.861,0.3637,0.0,0,58,75.7868,42,0,56,163.3125,0.2981,→,?,↑,↑,→
+product,afk stand,steady,True,10,,11,9,794,323,0.0126,0.5543,0.6568,0.0,0,21,59.6949,35,0,52,163.0372,0.5812,→,?,→,↑,→
+product,farm on account,steady,False,8,,10,4,271,97,0.0295,2.0791,1.46,0.0,0,4,16.1274,10,0,13,45.8226,1.4649,→,?,→,→,→
+product,guide,steady,False,8,,8,8,283,167,0.0283,0.0146,0.0146,0.375,0,3,155.1603,12,0,8,291.1862,0.0146,→,?,→,→,→
+product,account,not enough data,False,2,,2,2,584,267,0.0034,0.771,3.6645,0.5,0,51,88.6681,3,0,91,180.9172,3.6568,?,?,→,→,→
+product,pets,not enough data,False,1,,1,1,93,48,0.0108,8.7632,0.6105,0.0,0,3,4.0809,7,1,2,5.9742,0.7271,?,?,?,↓,→
+product,boost,not enough data,False,0,,0,0,75,52,0.0,,0.611,,0,3,11.8131,2,0,4,16.6089,0.4375,?,?,?,↑,→
+product,event farm,not enough data,False,0,,0,0,23,13,0.0,,0.4969,,0,0,0.5365,0,0,1,1.0726,0.4978,?,?,?,→,?
+product,private server,not enough data,False,0,,0,0,7,4,0.0,,0.1455,,0,0,0,0,0,0,0.3636,0.2906,?,?,?,↓,?
+egg location,-,mixed,False,25,,32,20,995,323,0.0251,0.2729,0.5495,0.04,0,28,65.2022,63,1,107,120.7364,0.4657,→,?,↓,↑,→
+egg location,enchanted forest,steady,False,25,,27,23,839,225,0.0298,0.4364,0.6106,0.0,0,3,45.8848,29,0,56,78.2124,0.5809,→,?,↓,→,→
+egg location,angels & demons,steady,True,9,,10,9,713,223,0.0126,0.1642,0.4262,0.0,0,19,40.1656,20,0,11,83.5475,0.3736,→,?,↑,↑,→
+egg location,any,steady,False,8,,10,7,465,167,0.0172,0.1363,0.2328,0.0,0,8,32.8016,24,1,24,80.4186,0.2034,→,?,→,↑,→
+egg location,latest (unnamed),steady,False,6,,7,6,208,87,0.0288,0.1459,0.3649,0.0,0,2,11.8333,18,0,46,25.9595,0.3641,→,?,↓,→,→
+egg location,titan temple,not enough data,False,3,,3,3,308,136,0.0097,0.4655,0.1507,0.0,0,4,11.8356,2,0,7,19.2705,0.1468,?,?,→,→,→
+egg location,cherry blossom,not enough data,False,1,,2,1,206,104,0.0049,0.0547,0.1459,0.0,0,1,6.8925,2,0,7,14.2651,0.1457,?,?,→,→,→
+egg location,cosmic,not enough data,False,1,,1,1,109,72,0.0092,0.0291,0.0436,0.0,0,3,11.882,2,0,8,24.839,0.0436,?,?,→,→,→
+egg location,hell / heaven,not enough data,False,1,,1,1,8,3,0.125,0.0685,0.4052,0.0,0,0,0.6,0,0,0,1.25,0.4041,?,?,?,→,?
+egg location,prehistoric,not enough data,False,0,,0,0,45,32,0.0,,0.0184,,0,0,1.9358,0,0,8,2.791,0.0176,?,?,↓,→,?
+egg location,abyss ocean,not enough data,False,0,,0,0,27,19,0.0,,0.0145,,0,0,1.4639,0,0,6,1.5345,0.0145,?,?,?,→,?
+egg delivery,seller comes to you,steady,False,58,,70,52,3275,604,0.0177,0.2216,0.3637,0.0,0,53,172.2897,117,2,218,372.7359,0.3341,→,?,↓,→,→
+egg delivery,other,mixed,False,17,,18,12,473,130,0.0359,0.1805,0.2921,0.0588,0,14,44.9276,32,0,49,59.034,0.247,→,?,↓,↑,→
+egg delivery,trade,steady,False,4,,5,2,162,47,0.0247,0.4012,0.6414,0.0,0,1,9.4865,11,0,13,16.8883,0.6381,→,?,↓,→,→
+egg delivery,mail,not enough data,False,0,,0,0,13,5,0.0,,0.073,,0,0,3.7935,0,0,0,4.1663,0.0726,?,?,?,→,?
+egg rarity,-,steady,False,70,,84,56,3348,624,0.0209,0.2131,0.291,0.0143,0,63,205.2831,141,2,244,405.3433,0.2728,→,?,↓,→,→
+egg rarity,eternal,mixed,False,5,,5,5,290,97,0.0172,2.5761,1.1242,0.0,0,1,13.1727,14,0,20,22.026,1.0202,→,?,↓,↑,→
+egg rarity,secret,steady,False,4,,4,4,240,124,0.0167,0.2185,0.5537,0.0,0,3,10.1794,4,0,13,22.2587,0.5424,→,?,→,→,→
+egg rarity,divine,not enough data,False,0,,0,0,40,25,0.0,,4.4792,,0,1,1.5287,1,0,3,2.8328,4.0713,?,?,?,↑,?
+egg rarity,infected,not enough data,False,0,,0,0,5,5,0.0,,0.0,,0,0,0.3333,0,0,0,0.3636,0.0,?,?,?,→,?

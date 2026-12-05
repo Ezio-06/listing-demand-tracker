@@ -1,0 +1,33 @@
+tracker coverage, last 24 h (Sun 00:28 -> Mon 00:28 local)
+as of 2026-11-23 00:28:28 local; expected 1 snapshot per category every 5 min
+
+[4490] Roblox / Steal An Egg
+  coverage 97.9%: 282 of 288 slots filled, 6 missed
+  good runs 282 (10 pc, 272 phone), 2 handoff overlaps
+  failed attempts 6 (6x NameResolution)
+  gaps (4):
+    Sun 10:45 -> Sun 11:01  16m
+    Sun 12:01 -> Sun 12:12  10m
+    Sun 12:22 -> Sun 12:37  16m
+    Sun 17:34 -> Sun 17:44  11m
+
+[925] Roblox / Murder Mystery 2
+  coverage 98.3%: 283 of 288 slots filled, 5 missed
+  good runs 282 (9 pc, 273 phone), 1 handoff overlaps
+  failed attempts 5 (5x NameResolution)
+  gaps (4):
+    Sun 10:45 -> Sun 10:55  10m
+    Sun 12:02 -> Sun 12:12  10m
+    Sun 12:22 -> Sun 12:38  16m
+    Sun 17:34 -> Sun 17:45  11m
+
+[4753] Roblox / Anime Adventures
+  coverage 98.3%: 283 of 288 slots filled, 5 missed
+  good runs 282 (9 pc, 273 phone), 1 handoff overlaps
+  failed attempts 5 (5x NameResolution)
+  gaps (4):
+    Sun 10:45 -> Sun 10:56  10m
+    Sun 12:02 -> Sun 12:12  10m
+    Sun 12:22 -> Sun 12:38  16m
+    Sun 17:34 -> Sun 17:45  11m
+
